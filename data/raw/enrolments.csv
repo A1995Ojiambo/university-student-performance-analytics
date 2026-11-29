@@ -1,0 +1,22 @@
+
+enrolment_id,student_id,programme,admission_year,semester,study_mode,enrolment_status
+E001,ST001,Business Administration,2022,Semester 1,Full-time,Enrolled
+E002,ST002,Computer Science,2022,Semester 1,Full-time,Enrolled
+E003,ST003,Finance,2021,Semester 1,Part-time,Enrolled
+E004,ST004,Information Technology,2023,Semester 1,Full-time,Enrolled
+E005,ST005,Business Administration,2021,Semester 1,Part-time,Withdrawn
+E006,ST006,Computer Science,2022,Semester 2,Full-time,Enrolled
+E007,ST007,Finance,2020,Semester 2,Full-time,Graduated
+E008,ST008,Information Technology,2023,Semester 2,Part-time,Withdrawn
+E009,ST009,Business Administration,2022,Semester 2,Full-time,Enrolled
+E010,ST010,Computer Science,2021,Semester 2,Full-time,Graduated
+E011,ST011,Finance,2023,Semester 1,Full-time,Enrolled
+E012,ST012,Information Technology,2022,Semester 1,Full-time,Withdrawn
+E013,ST013,Business Administration,2020,Semester 2,Full-time,Graduated
+E014,ST014,Computer Science,2023,Semester 2,Part-time,Enrolled
+E015,ST015,Finance,2022,Semester 1,Full-time,Enrolled
+E016,ST016,Information Technology,2021,Semester 1,Full-time,Enrolled
+E017,ST017,Business Administration,2023,Semester 2,Part-time,Withdrawn
+E018,ST018,Computer Science,2020,Semester 2,Full-time,Graduated
+E019,ST019,Finance,2021,Semester 1,Part-time,Enrolled
+E020,ST020,Information Technology,2022,Semester 2,Full-time,Enrolled
