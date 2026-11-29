@@ -1,0 +1,22 @@
+
+student_id,programme,admission_year,study_mode,attendance_rate,average_score,fee_balance,status
+ST001,Business Administration,2022,Full-time,92,78,0,Active
+ST002,Computer Science,2022,Full-time,85,72,15000,Active
+ST003,Finance,2021,Part-time,68,54,45000,Active
+ST004,Information Technology,2023,Full-time,95,86,0,Active
+ST005,Business Administration,2021,Part-time,45,38,85000,Withdrawn
+ST006,Computer Science,2022,Full-time,88,81,0,Active
+ST007,Finance,2020,Full-time,91,75,0,Graduated
+ST008,Information Technology,2023,Part-time,52,46,60000,Withdrawn
+ST009,Business Administration,2022,Full-time,79,65,10000,Active
+ST010,Computer Science,2021,Full-time,94,89,0,Graduated
+ST011,Finance,2023,Full-time,72,58,25000,Active
+ST012,Information Technology,2022,Full-time,40,35,95000,Withdrawn
+ST013,Business Administration,2020,Full-time,87,74,0,Graduated
+ST014,Computer Science,2023,Part-time,83,69,20000,Active
+ST015,Finance,2022,Full-time,96,91,0,Active
+ST016,Information Technology,2021,Full-time,76,63,15000,Active
+ST017,Business Administration,2023,Part-time,48,42,70000,Withdrawn
+ST018,Computer Science,2020,Full-time,90,84,0,Graduated
+ST019,Finance,2021,Part-time,81,67,30000,Active
+ST020,Information Technology,2022,Full-time,89,77,0,Active
